@@ -1,0 +1,20 @@
+[
+  {
+    "id": "q1",
+    "question": "AI 윤리 원칙에는 어떤 항목이 포함되나요?",
+    "must_contain": ["윤리", "원칙"],
+    "answer_keywords": ["윤리", "공정성", "투명성"]
+  },
+  {
+    "id": "q2",
+    "question": "AI 정책에서 개인정보 보호는 어떻게 설명하나요?",
+    "must_contain": ["개인정보", "보호"],
+    "answer_keywords": ["개인정보", "보호"]
+  },
+  {
+    "id": "q3",
+    "question": "AI 활용 시 주의해야 할 점은 무엇인가요?",
+    "must_contain": ["주의", "AI"],
+    "answer_keywords": ["주의", "검토", "책임"]
+  }
+]
